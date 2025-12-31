@@ -7,13 +7,10 @@ import {
   Preview,
   Section,
   Text,
-  Button,
   Font,
-  Row,
   Link,
   Hr,
 } from "@react-email/components";
-import * as React from "react";
 
 interface VerificationEmailProps {
   username: string;
